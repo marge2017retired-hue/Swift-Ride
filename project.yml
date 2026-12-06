@@ -1,0 +1,37 @@
+name: JJRide
+options:
+  bundleIdPrefix: com.jjrode
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: 11.0.0
+
+targets:
+  JJRide:
+    type: application
+    platform: iOS
+    sources:
+      - path: JJRide
+        excludes:
+          - Info.plist
+    info:
+      path: JJRide/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jjrode.app
+        PRODUCT_NAME: JJ Rode
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - package: Firebase
+        product: FirebaseCore
+      - package: Firebase
+        product: FirebaseAuth
+      - package: Firebase
+        product: FirebaseFirestore

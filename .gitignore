@@ -1,0 +1,10 @@
+# Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Firebase project-specific configuration (download from Firebase Console)
+JJRide/GoogleService-Info.plist
